@@ -219,10 +219,11 @@ b { font-weight: 600; color: var(--ink); }
   .shot:nth-child(2) { transform: none; }
 }
 
-.small-build { display: flex; align-items: center; justify-content: space-between; gap: 1.5rem; padding: 2rem 0; border-block: 1px solid var(--line); }
+.small-build { display: grid; grid-template-columns: minmax(220px, 380px) 1fr auto; align-items: center; gap: clamp(1.2rem, 3vw, 2.5rem); padding: 2rem 0; border-block: 1px solid var(--line); }
+.small-build__img { width: 100%; aspect-ratio: 16 / 9; object-fit: cover; border-radius: 12px; border: 1px solid var(--line); }
 .small-build h3 { font: 400 2rem/1.1 var(--display); margin-bottom: .4rem; }
 .small-build p:last-child { color: var(--ink-2); margin: 0; max-width: 62ch; }
-@media (max-width: 640px) { .small-build { flex-direction: column; align-items: flex-start; } }
+@media (max-width: 760px) { .small-build { grid-template-columns: 1fr; justify-items: start; } }
 
 /* =========================================================
    IMT results
