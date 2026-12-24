@@ -16,7 +16,7 @@
   <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
   <link rel="preconnect" href="https://fonts.googleapis.com">
   <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-  <link href="https://fonts.googleapis.com/css2?family=Fraunces:ital,opsz,wght@0,9..144,400;0,9..144,600;1,9..144,400;1,9..144,600&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
+  <link href="https://fonts.googleapis.com/css2?family=Fraunces:opsz,wght@9..144,500&family=Inter:wght@400;500;600&display=swap" rel="stylesheet">
   <link rel="preload" as="image" href="/assets/img/portrait.webp" type="image/webp">
   <link rel="stylesheet" href="/styles.css">
   <script>document.documentElement.classList.add('js')</script>
@@ -28,15 +28,25 @@
   </script>
   <script src="/main.js" defer></script>
 </head>
-<body>
+<body id="top">
+  <svg class="sprite" width="0" height="0" aria-hidden="true" focusable="false">
+    <symbol id="i-out" viewBox="0 0 24 24"><path d="M7 17 17 7M8 7h9v9"/></symbol>
+    <symbol id="i-down" viewBox="0 0 24 24"><path d="M12 5v14M6 13l6 6 6-6"/></symbol>
+    <symbol id="i-up" viewBox="0 0 24 24"><path d="M12 19V5M6 11l6-6 6 6"/></symbol>
+    <symbol id="i-right" viewBox="0 0 24 24"><path d="M5 12h14M13 6l6 6-6 6"/></symbol>
+    <symbol id="i-copy" viewBox="0 0 24 24"><rect x="9" y="9" width="11" height="11" rx="2"/><path d="M5 15H4V6a2 2 0 0 1 2-2h9v1"/></symbol>
+    <symbol id="i-check" viewBox="0 0 24 24"><path d="m5 13 4 4L19 7"/></symbol>
+    <symbol id="i-close" viewBox="0 0 24 24"><path d="M6 6l12 12M18 6 6 18"/></symbol>
+  </svg>
   <a class="skip" href="#main">Skip to content</a>
   <div class="progress" aria-hidden="true"><span></span></div>
 
-  <header class="nav" id="top">
+  <header class="nav">
     <div class="wrap nav__inner">
       <a class="nav__brand" href="#top" aria-label="Arpit Singh, back to top">AS<span>.</span></a>
+      <button class="nav__menu" type="button" aria-expanded="false" aria-controls="nav-links" aria-label="Menu"><span></span><span></span></button>
       <nav aria-label="Chapters">
-        <ul class="nav__links">
+        <ul class="nav__links" id="nav-links">
           <li><a href="#pune">Pune</a></li>
           <li><a href="#oracle">Oracle</a></li>
           <li><a href="#builds">Builds</a></li>
@@ -74,10 +84,10 @@
             I studied Mechanical Engineering at Army Institute of Technology, Pune, before joining Oracle Financial Services. Over nearly three years, I worked on deployment automation and release tools for Oracle's core and digital banking products. I'm now pursuing a PGDM at IMT Ghaziabad and independently building products that simplify everyday workflows.
           </p>
           <div class="hero__meta reveal" style="--d:.45s">
-            <span class="pill"><span class="dot" aria-hidden="true"></span>Incoming intern at TBX (formerly TransBnk)</span>
+            <span class="status"><span class="dot" aria-hidden="true"></span>Incoming intern at TBX (formerly TransBnk)</span>
           </div>
           <div class="hero__ctas reveal" style="--d:.55s">
-            <a class="btn btn--primary" href="#pune">Read the story <span aria-hidden="true">↓</span></a>
+            <a class="btn btn--primary" href="#pune">Read the story <span class="arr arr--down" aria-hidden="true"><svg class="ico"><use href="#i-down"/></svg></span></a>
             <a class="btn btn--ghost" href="/assets/Arpit_Singh_CV.pdf" download>Download CV</a>
           </div>
         </div>
@@ -89,7 +99,7 @@
       <ul class="wrap facts" aria-label="At a glance">
         <li class="fact reveal"><strong><span data-count="360">360</span> km</strong><span>Pune to Shirdi and back by bicycle</span></li>
         <li class="fact reveal" style="--d:.08s"><strong><span data-count="50">50</span>+</strong><span>Teams reached through Oracle's release-status hub</span></li>
-        <li class="fact reveal" style="--d:.16s"><strong><span data-count="2">2</span></strong><span>independent products: one live browser extension and one Android MVP</span></li>
+        <li class="fact reveal" style="--d:.16s"><strong><span data-count="2">2</span></strong><span>Independent products: one live browser extension and one Android MVP</span></li>
         <li class="fact reveal" style="--d:.24s"><strong>Top <span data-count="15">15</span></strong><span>Airtel iCreate 2026, national finalist</span></li>
       </ul>
     </section>
@@ -109,13 +119,13 @@
             <p class="reveal">I also spent weekends exploring the Sahyadris with friends, starting with treks to places such as Visapur Fort.</p>
           </div>
           <figure class="photo photo--tall reveal-img">
-            <img src="/assets/img/aitpune.webp" width="900" height="900" loading="lazy" decoding="async" alt="Arpit in a suit in front of the Army Institute of Technology building in Pune, with flags and gardens">
+            <div class="frame"><img src="/assets/img/aitpune.webp" width="900" height="900" loading="lazy" decoding="async" alt="Arpit in a suit in front of the Army Institute of Technology building in Pune, with flags and gardens"></div>
             <figcaption>Army Institute of Technology, Pune</figcaption>
           </figure>
         </div>
 
         <div class="route reveal" aria-label="AIT Pune to Shirdi ride, February 2020">
-          <div class="route__media reveal-img">
+          <div class="route__media frame">
             <img src="/assets/img/shirdi.webp" width="540" height="350" loading="lazy" decoding="async" alt="A group of about a dozen cyclists with helmets and bikes posing at a bridge railing beside a lake">
           </div>
           <div class="route__info">
@@ -123,7 +133,9 @@
             <p class="route__big"><span data-count="360">360</span> km</p>
             <svg class="route__line" viewBox="0 0 400 60" aria-hidden="true" focusable="false">
               <path class="route__path" d="M14 30 C 120 4, 180 56, 386 30"/>
+              <path class="route__done" pathLength="1" d="M14 30 C 120 4, 180 56, 386 30"/>
               <circle cx="14" cy="30" r="6"/><circle cx="386" cy="30" r="6"/>
+              <circle class="route__rider" r="5"/>
             </svg>
             <div class="route__ends"><span>AIT Pune</span><span>Shirdi</span></div>
             <p class="route__note">180 km out, 180 km back, with friends from college.</p>
@@ -147,7 +159,7 @@
 
         <div class="split split--flip">
           <figure class="photo reveal-img">
-            <img src="/assets/img/oracle.webp" width="900" height="900" loading="lazy" decoding="async" alt="Arpit in formal wear with an ID lanyard, standing in front of Oracle's glass office buildings">
+            <div class="frame"><img src="/assets/img/oracle.webp" width="900" height="900" loading="lazy" decoding="async" alt="Arpit in formal wear with an ID lanyard, standing in front of Oracle's glass office buildings"></div>
             <figcaption>Oracle, 2023</figcaption>
           </figure>
           <div class="split__text prose">
@@ -172,27 +184,27 @@
           <p class="pipeline__cap">The release path my tools automated, end to end</p>
         </div>
 
-        <div class="cards3">
-          <article class="card reveal">
-            <p class="card__num">Adoption</p>
+        <div class="work">
+          <article class="work__row reveal">
+            <p class="work__label">Adoption</p>
             <h3>Self-service deployment and release visibility</h3>
             <p>I built Digx Deploy, a self-service deployment platform that simplified OCI workflows for 50+ engineers, with rollback and live health monitoring. I also developed an Oracle APEX release-status hub that consolidated builds, deployments and job tracking for 50+ teams, reducing the need for manual status updates.</p>
           </article>
-          <article class="card reveal" style="--d:.08s">
-            <p class="card__num">Automation</p>
+          <article class="work__row reveal" style="--d:.08s">
+            <p class="work__label">Automation</p>
             <h3>Upgrades without trial and error</h3>
             <p>I developed an AI-assisted upgrade-readiness tool to reduce manual patchset checks and trial-and-error during banking-software upgrades. I also automated end-to-end release workflows through zero-touch GitLab CI pipelines using Docker and Kubernetes, with quality checks built in.</p>
           </article>
-          <article class="card reveal" style="--d:.16s">
-            <p class="card__num">Risk</p>
+          <article class="work__row reveal" style="--d:.16s">
+            <p class="work__label">Risk</p>
             <h3>100% patch compliance</h3>
             <p>I converted Jenkins and GitHub events into automated release-status updates for onsite and offshore teams. Separately, patch automation, critical-CVE remediation and WebLogic hardening contributed to 100% OS and WebLogic patch compliance across managed servers.</p>
           </article>
         </div>
 
         <aside class="interlude reveal-img" aria-label="Interlude">
-          <img src="/assets/img/crag.webp" width="619" height="1100" loading="lazy" decoding="async" alt="A lone figure sitting on top of a rocky crag above misty mountain ridges">
-          <p>A break from the desk: a Himalayan trek in May 2025.<a href="#outside">See the trip <span aria-hidden="true">→</span></a></p>
+          <div class="frame"><img src="/assets/img/crag.webp" width="619" height="1100" loading="lazy" decoding="async" alt="A lone figure sitting on top of a rocky crag above misty mountain ridges"></div>
+          <p>A break from the desk: a Himalayan trek in May 2025.<a href="#outside" data-tab="tab-trek">See the trip <span class="arr arr--right" aria-hidden="true"><svg class="ico"><use href="#i-right"/></svg></span></a></p>
         </aside>
       </div>
     </section>
@@ -215,9 +227,9 @@
             <ul class="tags" aria-label="Built with"><li>TypeScript</li><li>Manifest V3</li><li>Vite</li><li>Vitest</li><li>IndexedDB</li></ul>
             <p class="product__note">Independently designed, built and shipped.</p>
             <div class="product__links">
-              <a class="btn btn--primary" href="https://referral-scout.vercel.app/" target="_blank" rel="noopener">Visit site<span class="sr-only"> (opens in new tab)</span> <span aria-hidden="true">↗</span></a>
-              <a class="btn btn--ghost" href="https://microsoftedge.microsoft.com/addons/detail/referral-scout-jobs-and-/lhfibhgokebhefdagadklckepkbbljhc" target="_blank" rel="noopener">Edge Add-ons<span class="sr-only"> (opens in new tab)</span> <span aria-hidden="true">↗</span></a>
-              <a class="btn btn--ghost" href="https://github.com/arpitsingh6055/Referral-Scout" target="_blank" rel="noopener">Source<span class="sr-only"> (opens in new tab)</span> <span aria-hidden="true">↗</span></a>
+              <a class="btn btn--primary" href="https://referral-scout.vercel.app/" target="_blank" rel="noopener">Visit site<span class="sr-only"> (opens in new tab)</span> <span class="arr arr--out" aria-hidden="true"><svg class="ico"><use href="#i-out"/></svg></span></a>
+              <a class="btn btn--ghost" href="https://microsoftedge.microsoft.com/addons/detail/referral-scout-jobs-and-/lhfibhgokebhefdagadklckepkbbljhc" target="_blank" rel="noopener">Edge Add-ons<span class="sr-only"> (opens in new tab)</span> <span class="arr arr--out" aria-hidden="true"><svg class="ico"><use href="#i-out"/></svg></span></a>
+              <a class="btn btn--ghost" href="https://github.com/arpitsingh6055/Referral-Scout" target="_blank" rel="noopener">Source<span class="sr-only"> (opens in new tab)</span> <span class="arr arr--out" aria-hidden="true"><svg class="ico"><use href="#i-out"/></svg></span></a>
             </div>
           </div>
           <div class="shots shots--rs" role="group" tabindex="0" aria-label="Referral Scout screenshots">
@@ -236,9 +248,9 @@
             <ul class="tags" aria-label="Built with"><li>Flutter</li><li>Dart</li><li>SQLCipher</li><li>Android Keystore</li></ul>
             <p class="product__note">The product is an early MVP, not clinically validated, and its estimates should not be used as contraception.</p>
             <div class="product__links">
-              <a class="btn btn--primary" href="https://arpitsingh6055.github.io/SheCare/" target="_blank" rel="noopener">Visit site<span class="sr-only"> (opens in new tab)</span> <span aria-hidden="true">↗</span></a>
-              <a class="btn btn--ghost" href="https://github.com/arpitsingh6055/SheCare/releases/download/v0.2.0/app-arm64-v8a-release.apk">Download APK <span class="sr-only">(Android, v0.2.0)</span><span aria-hidden="true">↓</span></a>
-              <a class="btn btn--ghost" href="https://github.com/arpitsingh6055/SheCare" target="_blank" rel="noopener">Source<span class="sr-only"> (opens in new tab)</span> <span aria-hidden="true">↗</span></a>
+              <a class="btn btn--primary" href="https://arpitsingh6055.github.io/SheCare/" target="_blank" rel="noopener">Visit site<span class="sr-only"> (opens in new tab)</span> <span class="arr arr--out" aria-hidden="true"><svg class="ico"><use href="#i-out"/></svg></span></a>
+              <a class="btn btn--ghost" href="https://github.com/arpitsingh6055/SheCare/releases/download/v0.2.0/app-arm64-v8a-release.apk">Download APK <span class="sr-only">(Android, v0.2.0)</span><span class="arr arr--down" aria-hidden="true"><svg class="ico"><use href="#i-down"/></svg></span></a>
+              <a class="btn btn--ghost" href="https://github.com/arpitsingh6055/SheCare" target="_blank" rel="noopener">Source<span class="sr-only"> (opens in new tab)</span> <span class="arr arr--out" aria-hidden="true"><svg class="ico"><use href="#i-out"/></svg></span></a>
             </div>
           </div>
           <div class="shots shots--sc" role="group" tabindex="0" aria-label="SheCare screenshots">
@@ -255,7 +267,7 @@
             <h3>Pacman Master</h3>
             <p>A browser-based Pac-Man game built with keyboard controls, two chasing ghosts, power dots and collision detection.</p>
           </div>
-          <a class="btn btn--ghost" href="https://packmanmaster.vercel.app/" target="_blank" rel="noopener">Play<span class="sr-only"> (opens in new tab)</span> <span aria-hidden="true">↗</span></a>
+          <a class="btn btn--ghost" href="https://packmanmaster.vercel.app/" target="_blank" rel="noopener">Play<span class="sr-only"> (opens in new tab)</span> <span class="arr arr--out" aria-hidden="true"><svg class="ico"><use href="#i-out"/></svg></span></a>
         </div>
       </div>
     </section>
@@ -275,7 +287,7 @@
             <p class="reveal">I also placed in the Top 100 of Perfetti Van Melle's Confy Challenge 4.0. I'm an incoming intern at TBX (formerly TransBnk).</p>
           </div>
           <figure class="photo photo--tall reveal-img">
-            <img src="/assets/img/icreate.webp" width="800" height="1067" loading="lazy" decoding="async" alt="Arpit with teammates Jayashree Mittal and Srijani Paul in formal wear at the Airtel iCreate finals venue">
+            <div class="frame"><img src="/assets/img/icreate.webp" width="800" height="1067" loading="lazy" decoding="async" alt="Arpit with teammates Jayashree Mittal and Srijani Paul in formal wear at the Airtel iCreate finals venue"></div>
             <figcaption>Airtel iCreate 2026 finals, with Jayashree Mittal and Srijani Paul</figcaption>
           </figure>
         </div>
@@ -343,11 +355,11 @@
         <h2 id="contact-title" class="contact__title reveal">Working on a fintech or product problem? I'd be glad to hear about it.</h2>
         <div class="contact__links reveal">
           <a class="contact__mail" href="mailto:pgp26arpitsingh@imt.ac.in">pgp26arpitsingh@imt.ac.in</a>
-          <button class="btn btn--ghost copy" type="button" data-copy="pgp26arpitsingh@imt.ac.in">Copy email</button>
+          <button class="btn btn--ghost copy" type="button" data-copy="pgp26arpitsingh@imt.ac.in"><span class="copy__ico" aria-hidden="true"><svg class="ico"><use href="#i-copy"/></svg><svg class="ico"><use href="#i-check"/></svg></span><span class="copy__txt">Copy email</span></button>
         </div>
         <ul class="contact__social reveal">
-          <li><a href="https://www.linkedin.com/in/arpit45/" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in new tab)</span> <span aria-hidden="true">↗</span></a></li>
-          <li><a href="https://github.com/arpitsingh6055" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span> <span aria-hidden="true">↗</span></a></li>
+          <li><a href="https://www.linkedin.com/in/arpit45/" target="_blank" rel="noopener">LinkedIn<span class="sr-only"> (opens in new tab)</span> <span class="arr arr--out" aria-hidden="true"><svg class="ico"><use href="#i-out"/></svg></span></a></li>
+          <li><a href="https://github.com/arpitsingh6055" target="_blank" rel="noopener">GitHub<span class="sr-only"> (opens in new tab)</span> <span class="arr arr--out" aria-hidden="true"><svg class="ico"><use href="#i-out"/></svg></span></a></li>
           <li><a href="/assets/Arpit_Singh_CV.pdf" download>CV (PDF)</a></li>
         </ul>
         <p class="sr-only" role="status" aria-live="polite" id="copy-status"></p>
@@ -357,11 +369,11 @@
 
   <footer class="footer wrap">
     <p>© <span id="year">2026</span> Arpit Singh</p>
-    <a href="#top">Back to top <span aria-hidden="true">↑</span></a>
+    <a href="#top">Back to top <span class="arr arr--up" aria-hidden="true"><svg class="ico"><use href="#i-up"/></svg></span></a>
   </footer>
 
   <dialog class="lightbox" id="lightbox" aria-label="Enlarged photo">
-    <button class="lightbox__close" type="button" aria-label="Close">×</button>
+    <button class="lightbox__close" type="button" aria-label="Close"><svg class="ico" aria-hidden="true"><use href="#i-close"/></svg></button>
     <img alt="">
     <p class="lightbox__cap"></p>
   </dialog>
