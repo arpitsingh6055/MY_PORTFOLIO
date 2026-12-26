@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Referral Scout | Arpit Singh</title>
-  <meta name="description" content="How Referral Scout turned a scattered referral search into one browser side panel, and where it leaves the decision to the user.">
-  <meta name="theme-color" content="#1a55d6">
+  <meta name="description" content="How 18 interviews about lost referrals became a browser extension that keeps each job, person, conversation and next step together.">
+  <meta name="theme-color" content="#4b31d6">
   <link rel="canonical" href="https://myportfolio-arpit-9005.vercel.app/work/referral-scout/">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://myportfolio-arpit-9005.vercel.app/work/referral-scout/">
   <meta property="og:title" content="Referral Scout | Arpit Singh">
-  <meta property="og:description" content="How Referral Scout turned a scattered referral search into one browser side panel, and where it leaves the decision to the user.">
+  <meta property="og:description" content="How 18 interviews about lost referrals became a browser extension that keeps each job, person, conversation and next step together.">
   <meta property="og:image" content="https://myportfolio-arpit-9005.vercel.app/assets/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -37,73 +37,92 @@
     <section class="case-hero product--scout on-colour">
       <div class="case-hero__text">
         <h1>Referral Scout</h1>
-        <p>A browser side panel that keeps each job, the person who can refer you, the conversation and the next step in one place.</p>
+        <p>A job search is a chain: a job, the right person, a conversation, the next step. Referral Scout keeps all four together, in a side panel beside LinkedIn.</p>
         <div class="actions">
-        <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/referral-scout-jobs-and-/lhfibhgokebhefdagadklckepkbbljhc">Get it for Edge</a>
-        <a class="link" href="https://referral-scout.vercel.app/">Product site</a>
-        <a class="link" href="https://github.com/arpitsingh6055/Referral-Scout">Source</a>
+          <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/referral-scout-jobs-and-/lhfibhgokebhefdagadklckepkbbljhc">Get it for Edge</a>
+          <a class="link" href="https://referral-scout.vercel.app/">Product site</a>
+          <a class="link" href="https://github.com/arpitsingh6055/Referral-Scout">Source</a>
         </div>
       </div>
-      <img class="case-hero__img" src="/assets/img/proj/rs-home.webp" width="600" height="1500" alt="Referral Scout home screen, showing a search for people who could give a referral">
+      <img class="case-hero__img" src="/assets/img/proj/rs-agreed.webp" width="400" height="860" alt="A job in Referral Scout: the referral is agreed, and the next step is to apply">
     </section>
     <dl class="facts">
-    <div><dt>Platform</dt><dd>Chrome and Edge extension</dd></div>
-    <div><dt>Status</dt><dd>Live on Edge Add-ons</dd></div>
+    <div><dt>Status</dt><dd>Free, live on Edge Add-ons. Installs on Chrome from a download</dd></div>
+    <div><dt>My part</dt><dd>Built the extension. The research was a team effort</dd></div>
     <div><dt>Built with</dt><dd>TypeScript, Manifest V3, Vite, IndexedDB</dd></div>
-    <div><dt>Data</dt><dd>Stored in your browser</dd></div>
+    <div><dt>Tests</dt><dd>More than 110 automated test files</dd></div>
     </dl>
     <div class="case">
       <section>
-        <h2>The search falls apart between the steps</h2>
+        <h2>People lose the thread, not the skill</h2>
         <div class="case__body">
-          <p>Finding a job, finding someone there who can refer you and writing to them are three separate chores. Eighteen interviews with students and working professionals showed where it breaks: people lose track of who they asked, about what, and when.</p>
+          <p>One student applied to five or six internships a day and tracked them through LinkedIn notifications. They were shortlisted for one, then missed the interview because the thread was buried.</p>
+          <p>That wasn’t unusual. My team spoke to 18 students and working professionals, then coded every transcript.</p>
           <div class="tally">
-            <p><b>15 of 18</b> described losing a contact, a reply or an opportunity<span aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></p>
+            <p><b>15 of 18</b> had lost a contact, a reply or a whole opportunity<span aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></p>
             <p><b>9 of 18</b> kept no record outside LinkedIn<span aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></p>
           </div>
-          <p>Replies typically took one to three weeks, which is long enough to forget the thread.</p>
+          <p>The other nine kept notes, a spreadsheet or a script of their own, and those broke too. The most organised person we met rebuilt their tracker every one to two weeks. Replies often took more than a week, and by then people had to work out which job the message was about.</p>
         </div>
       </section>
       <section>
-        <h2>A side panel, not another app</h2>
+        <h2>The insight: nobody needs a better spreadsheet</h2>
         <div class="case__body">
-          <p>Two concepts were on the table. The deciding question was which risky assumption was easier to live with.</p>
+          <p>Typing in updates is the step everyone skips. A new tracker would ask for the one habit people already fail at, so we chose the idea that removes it.</p>
           <dl class="pairs">
-            <div><dt>A separate career app with a tracker and calendar</dt><dd>Only works if people keep a second app up to date by hand.</dd></div>
-            <div><dt>A side panel beside LinkedIn (chosen)</dt><dd>Only works if people trust a tool to draft and track their outreach.</dd></div>
+            <div><dt>A separate career app with a tracker and calendar</dt><dd>Easy to build. It only works if people keep a second app up to date by hand.</dd></div>
+            <div><dt>A side panel beside LinkedIn (chosen)</dt><dd>Harder to build. The job, the person, the note and the next step are saved because they happened.</dd></div>
           </dl>
-          <p>That choice made trust the main design constraint. By default every message waits for approval, applications stop before Submit, and a LinkedIn limit or security check pauses the work.</p>
+          <p>The interviews also overturned two of our assumptions. Silence isn’t apathy: referrers skip vague requests, so every note names the role and the reason. And some people stop for good reasons, so “Not for me” and “Contact nobody” are proper choices, not dead ends.</p>
         </div>
       </section>
       <section>
-        <h2>What changed after people tried it</h2>
+        <h2>One job, from search to submit</h2>
         <div class="case__body">
-          <p>Students and a working professional used the first prototype on their own laptops. Their complaints set the next version.</p>
-          <dl class="pairs">
-            <div><dt>Too many setup screens</dt><dd>Setup cut to three required steps</dd></div>
-            <div><dt>Unsure what to do next on a job</dt><dd>Every job has one next step</dd></div>
-            <div><dt>Home was a wall of numbers</dt><dd>Home shows only what needs you</dd></div>
-            <div><dt>Waiting for the search to finish</dt><dd>Search runs in the background</dd></div>
-            <div><dt>Unclear which job a reply was about</dt><dd>A helper in the LinkedIn chat names the job</dd></div>
-            <div><dt>Retyping details into forms</dt><dd>Autofill, with fields highlighted for review</dd></div>
-          </dl>
-        </div>
-      </section>
-      <section>
-        <h2>The product today</h2>
-        <div class="case__body">
-          <div class="shots" role="group" aria-label="Screenshots" tabindex="0">
-            <figure><img src="/assets/img/proj/rs-home.webp" width="600" height="1500" loading="lazy" decoding="async" alt="Home screen with a four-step progress tracker and three companies being searched"><figcaption>Home: where the search stands</figcaption></figure>
-            <figure><img src="/assets/img/proj/rs-jobs.webp" width="600" height="1500" loading="lazy" decoding="async" alt="Jobs screen listing companies with counts for asked, accepted, replied and referred"><figcaption>Jobs: the pipeline by company</figcaption></figure>
-            <figure><img src="/assets/img/proj/rs-tracker.webp" width="600" height="1500" loading="lazy" decoding="async" alt="Dark-mode screen showing a live LinkedIn job search with an activity log"><figcaption>A search running</figcaption></figure>
+          <p>It searches LinkedIn and up to ten other job sites. Writing help comes from your own ChatGPT, Gemini or Claude account. These screens show sample data.</p>
+        <div class="journey">
+          <ol class="journey__steps">
+            <li><button type="button" data-step="0" aria-pressed="true"><b>Find a job that fits</b><span>It reads every full description against your CV, scores the fit and says why.</span></button></li>
+            <li><button type="button" data-step="1" aria-pressed="false"><b>See who could refer you</b><span>Recruiters, the hiring team, alumni and people you already know, grouped, with the strongest ticked.</span></button></li>
+            <li><button type="button" data-step="2" aria-pressed="false"><b>Approve each note</b><span>Written for that person and that role. Edit it, approve it or skip them.</span></button></li>
+            <li><button type="button" data-step="3" aria-pressed="false"><b>Know the next step</b><span>When someone agrees to refer you, the job itself tells you to apply now.</span></button></li>
+            <li><button type="button" data-step="4" aria-pressed="false"><b>Check it and submit</b><span>Forms are filled from your CV, with every field highlighted. You press Submit.</span></button></li>
+          </ol>
+          <div class="journey__screen">
+            <img src="/assets/img/proj/rs-choose.webp" width="400" height="860" loading="lazy" decoding="async" alt="Referral Scout Jobs list, best fit first, with a reason to act on each job">
+            <img src="/assets/img/proj/rs-people.webp" width="400" height="860" loading="lazy" decoding="async" alt="People found at one company, grouped, with four ticked and a note that nothing is sent until you choose" hidden>
+            <img src="/assets/img/proj/rs-note.webp" width="400" height="860" loading="lazy" decoding="async" alt="A short invitation note to a product manager, with Approve, Open profile and Skip buttons" hidden>
+            <img src="/assets/img/proj/rs-agreed.webp" width="400" height="860" loading="lazy" decoding="async" alt="A job page showing that a contact agreed to refer, with Apply now as the next step" hidden>
+            <img src="/assets/img/proj/rs-form.webp" width="535" height="1110" loading="lazy" decoding="async" alt="A real application form filled with test data, each filled field outlined in green" hidden>
           </div>
-          <p>It can fill applications on LinkedIn and 27 applicant-tracking systems from your CV. Writing help comes from your own ChatGPT, Gemini or Claude sign-in.</p>
+        </div>
+        </div>
+      </section>
+      <section>
+        <h2>It does the legwork. You decide.</h2>
+        <div class="case__body">
+          <p>A tool that writes to people in your name has to be careful by default.</p>
+          <dl class="pairs">
+            <div><dt>Nothing goes out unseen</dt><dd>You choose who to contact and can edit any note. Invitations are sent one at a time.</dd></div>
+            <div><dt>Never sent twice</dt><dd>If LinkedIn stops responding mid-send, it checks the chat or profile before trying again.</dd></div>
+            <div><dt>Never guessed</dt><dd>If it can’t tell whether an application went through, it asks you. It doesn’t retry.</dd></div>
+            <div><dt>One record per person</dt><dd>Someone found through two jobs isn’t approached twice as a stranger.</dd></div>
+            <div><dt>Data stays with you</dt><dd>CV, jobs, people and messages are stored in your browser. It never asks for a password.</dd></div>
+          </dl>
+          <p>I also audited what it writes. The audit caught notes opening with “Hi Dr.,” and company names like “Razorpay (India) Pvt. Ltd.” Both are fixed, and messages now go through one shared check before they can be approved.</p>
+        </div>
+      </section>
+      <section>
+        <h2>The full picture, on a bigger screen</h2>
+        <div class="case__body">
+          <figure class="shot-wide"><img src="/assets/img/proj/rs-dashboard.webp" width="1440" height="900" loading="lazy" decoding="async" alt="Referral Scout dashboard with 16 jobs, three needing a decision, and the selected job’s progress and people"><figcaption>The dashboard puts what needs a decision first. Sample data.</figcaption></figure>
         </div>
       </section>
       <section>
         <h2>What is still open</h2>
         <div class="case__body">
-          <p>Eighteen interviews is a small base, and one professional thought referrals matter less in today’s market. The product depends on LinkedIn, where any automation carries some account risk. A paid model for campuses has been proposed but not tested.</p>
+          <p>LinkedIn does not permit automated activity, so using the extension carries a real risk to the account. It says so before the first invitation, waits for you to accept, and stops when LinkedIn shows a limit or a security check. That lowers the risk but doesn’t remove it.</p>
+          <p>Eighteen interviews is a small base, and one professional thought referrals matter less in today’s market. The plan to fund it through campus licences is untested.</p>
         </div>
       </section>
     </div>

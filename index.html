@@ -4,13 +4,13 @@
   <meta charset="utf-8">
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Arpit Singh | Builder, ex-Oracle, PGDM at IMT Ghaziabad</title>
-  <meta name="description" content="Arpit Singh builds tools that make complex workflows easier to run. Release tooling at Oracle, independent products, and a PGDM at IMT Ghaziabad.">
+  <meta name="description" content="Arpit Singh builds tools that make complex workflows easier to run. Release platforms used by 50+ teams at Oracle, independent products, and a PGDM at IMT Ghaziabad.">
   <meta name="theme-color" content="#c1beb6">
   <link rel="canonical" href="https://myportfolio-arpit-9005.vercel.app/">
   <meta property="og:type" content="profile">
   <meta property="og:url" content="https://myportfolio-arpit-9005.vercel.app/">
   <meta property="og:title" content="Arpit Singh | Builder, ex-Oracle, PGDM at IMT Ghaziabad">
-  <meta property="og:description" content="Arpit Singh builds tools that make complex workflows easier to run. Release tooling at Oracle, independent products, and a PGDM at IMT Ghaziabad.">
+  <meta property="og:description" content="Arpit Singh builds tools that make complex workflows easier to run. Release platforms used by 50+ teams at Oracle, independent products, and a PGDM at IMT Ghaziabad.">
   <meta property="og:image" content="https://myportfolio-arpit-9005.vercel.app/assets/og.jpg">
   <meta property="og:image:width" content="1200">
   <meta property="og:image:height" content="630">
@@ -41,7 +41,7 @@
     <section class="hero">
       <div class="hero__text">
         <h1>I build tools that make complex workflows easier to run.</h1>
-        <p>I spent nearly three years at Oracle, automating how banking software gets released. Now I’m a PGDM student at IMT Ghaziabad, building products of my own, and an incoming intern at TBX (formerly TransBnk).</p>
+        <p>At Oracle, I built the platforms 50+ teams used to deploy banking software and see where each release stood. Now I’m a PGDM student at IMT Ghaziabad, shipping products of my own, and an incoming intern at TBX (formerly TransBnk).</p>
         <div class="actions">
           <a class="btn" href="#work">See the work</a>
           <a class="link" href="/assets/Arpit_Singh_CV.pdf" download>Download CV</a>
@@ -51,33 +51,43 @@
     </section>
 
     <section id="work" aria-labelledby="work-title">
-      <div class="work__intro">
-        <h2 id="work-title">Products</h2>
-        <p>Each one takes over a tedious part of an everyday task.</p>
-      </div>
-
-      <article class="product product--scout on-colour">
-        <div class="product__text">
+      <h2 class="sr-only" id="work-title">Work</h2>
+      <article class="scout on-colour">
+        <div class="scout__top">
           <h2>Referral Scout</h2>
-          <p class="product__lead">Keeps the job, the person who can refer you, the conversation and the next step together, in a side panel beside LinkedIn.</p>
-          <p>It ranks jobs against your CV, finds people who could refer you and drafts a note to each of them. By default, nothing is sent until you approve it.</p>
-          <p class="product__status">Chrome and Edge extension, live on Edge Add-ons</p>
-          <div class="actions">
-            <a class="btn" href="/work/referral-scout/">Read the case</a>
-            <a class="link" href="https://referral-scout.vercel.app/">Visit the site</a>
+          <div>
+            <p class="product__lead">A job search is a chain: the job, the person who can refer you, the conversation and the next step. LinkedIn keeps each link in a different place, so people hold the chain together from memory, and it breaks.</p>
+            <p>My team interviewed 18 job seekers, and 15 had lost a contact, a reply or a whole opportunity that way. So I built a browser extension that keeps the chain in one side panel, beside LinkedIn.</p>
+            <div class="actions">
+              <a class="btn" href="/work/referral-scout/">Read the case</a>
+              <a class="link" href="https://referral-scout.vercel.app/">Visit the site</a>
+              <a class="link" href="https://microsoftedge.microsoft.com/addons/detail/referral-scout-jobs-and-/lhfibhgokebhefdagadklckepkbbljhc">Get it for Edge</a>
+            </div>
           </div>
         </div>
-        <div class="panels panels--scout">
-          <img src="/assets/img/proj/rs-home.webp" width="600" height="1500" loading="lazy" decoding="async" alt="Referral Scout home: four steps from finding jobs to reaching out, with three companies being searched for referrers">
-          <img src="/assets/img/proj/rs-jobs.webp" width="600" height="1500" loading="lazy" decoding="async" alt="Referral Scout jobs pipeline, counting people asked, accepted, replied and referred at each company">
+        <div class="journey">
+          <ol class="journey__steps">
+            <li><button type="button" data-step="0" aria-pressed="true"><b>Find a job that fits</b><span>It reads every full description against your CV, scores the fit and says why.</span></button></li>
+            <li><button type="button" data-step="1" aria-pressed="false"><b>See who could refer you</b><span>Recruiters, the hiring team, alumni and people you already know, grouped, with the strongest ticked.</span></button></li>
+            <li><button type="button" data-step="2" aria-pressed="false"><b>Approve each note</b><span>Written for that person and that role. Edit it, approve it or skip them.</span></button></li>
+            <li><button type="button" data-step="3" aria-pressed="false"><b>Know the next step</b><span>When someone agrees to refer you, the job itself tells you to apply now.</span></button></li>
+            <li><button type="button" data-step="4" aria-pressed="false"><b>Check it and submit</b><span>Forms are filled from your CV, with every field highlighted. You press Submit.</span></button></li>
+          </ol>
+          <div class="journey__screen">
+            <img src="/assets/img/proj/rs-choose.webp" width="400" height="860" loading="lazy" decoding="async" alt="Referral Scout Jobs list, best fit first, with a reason to act on each job">
+            <img src="/assets/img/proj/rs-people.webp" width="400" height="860" loading="lazy" decoding="async" alt="People found at one company, grouped, with four ticked and a note that nothing is sent until you choose" hidden>
+            <img src="/assets/img/proj/rs-note.webp" width="400" height="860" loading="lazy" decoding="async" alt="A short invitation note to a product manager, with Approve, Open profile and Skip buttons" hidden>
+            <img src="/assets/img/proj/rs-agreed.webp" width="400" height="860" loading="lazy" decoding="async" alt="A job page showing that a contact agreed to refer, with Apply now as the next step" hidden>
+            <img src="/assets/img/proj/rs-form.webp" width="535" height="1110" loading="lazy" decoding="async" alt="A real application form filled with test data, each filled field outlined in green" hidden>
+          </div>
         </div>
       </article>
 
       <article class="product product--shecare on-colour">
         <div class="product__text">
           <h2>SheCare</h2>
-          <p class="product__lead">A period tracker that keeps your cycle on your phone and nowhere else.</p>
-          <p>Records sit in an encrypted database, and the app never asks Android for internet access. When someone’s history is too irregular for a fair estimate, it shows no date and explains why.</p>
+          <p class="product__lead">Cycle data can reveal a pregnancy or an illness. SheCare keeps it encrypted on the phone and never asks Android for internet access, so it has no way to send it anywhere.</p>
+          <p>It also knows when not to guess. If your cycles vary too much for a fair estimate, it shows no date and tells you why.</p>
           <p class="product__status">Android preview, not clinically validated</p>
           <div class="actions">
             <a class="btn" href="/work/shecare/">Read the case</a>
@@ -93,8 +103,8 @@
       <article class="product product--prompter on-colour">
         <div class="product__text">
           <h2>Teleprompter</h2>
-          <p class="product__lead">Your script floats over your slides, and the people watching your shared screen see only the slides.</p>
-          <p>It works on one display, never takes the keyboard away from the presentation, and can follow your voice as you speak.</p>
+          <p class="product__lead">Present from one screen and still read your notes. The script floats over your slides, and everyone watching the call sees only the slides.</p>
+          <p>It follows your voice, waits when you pause and never takes the keyboard from your presentation. In a test recording on Zoom, the script appeared in none of 617 frames.</p>
           <p class="product__status">Windows app in preview</p>
           <div class="actions">
             <a class="btn" href="/work/teleprompter/">Read the case</a>
@@ -117,10 +127,9 @@
 
       <article class="product product--study">
         <div class="product__text">
-          <h2>Coursera AI Study Assistant</h2>
-          <p class="product__lead">Shows what is left in a course and when it’s due, and drafts suggestions for quizzes, assignments and peer reviews.</p>
-          <p>It works through your own ChatGPT, Claude or Gemini tab, so it needs no API key. Suggestions are highlighted on the page, and anything it can’t answer is left for you.</p>
-          <p>An optional mode also submits graded work by itself. Coursera warns that handing in work made with AI can mean a failed course or a closed account, and the extension shows that warning.</p>
+          <h2>Coursera quiz automation</h2>
+          <p class="product__lead">A Chrome extension that reads a Coursera quiz, asks ChatGPT, Claude or Gemini in your own tab, and fills in the answers.</p>
+          <p>Every answer is highlighted so you can check it, and anything the AI can’t answer is left for you. It can draft assignments and peer reviews too, and an optional mode submits the work as well.</p>
           <p class="product__status">Chrome extension, installed from source</p>
           <div class="actions">
             <a class="btn" href="https://github.com/arpitsingh6055/coursera-ai-study-assistant">See the source</a>
@@ -137,17 +146,31 @@
       <div class="oracle__top">
         <div>
           <h2 id="oracle-title">At Oracle, I took the manual steps out of releasing banking software</h2>
-          <p>I was a Technical Associate Consultant at Oracle Financial Services Software from August 2023 to June 2026, working on FLEXCUBE and OBDX, its core and digital banking products. Each release needed checks, builds, deployments and status updates across onsite and offshore teams. This is what I built for each step.</p>
+          <p>I was a Technical Associate Consultant at Oracle Financial Services Software from August 2023 to June 2026, working on FLEXCUBE and OBDX, its core and digital banking products. A release meant checks, builds, deployments and status updates across onsite and offshore teams, and too many of them waited on someone doing them by hand.</p>
         </div>
         <img src="/assets/img/oracle.webp" width="900" height="900" loading="lazy" decoding="async" alt="Arpit in a white shirt and ID lanyard in front of Oracle’s glass office buildings">
       </div>
-      <ol class="steps">
-        <li><h3>Check readiness</h3><p>An AI-assisted tool that checks whether an environment is ready to upgrade, replacing manual patchset checks and trial and error.</p></li>
-        <li><h3>Build and test</h3><p>Zero-touch GitLab CI pipelines on Docker and Kubernetes, with quality checks built in.</p></li>
-        <li><h3>Deploy</h3><p>Digx Deploy, a self-service platform for Oracle Cloud deployments, with rollback and live health monitoring. I gathered its requirements from the release team.</p></li>
-        <li><h3>Share status</h3><p>An Oracle APEX hub that gave 50+ teams one place for builds, deployments and job tracking. Jenkins and GitHub events became automatic updates for onsite and offshore teams.</p></li>
-        <li><h3>Stay patched</h3><p>Patch automation, critical-CVE fixes and WebLogic hardening, which contributed to 100% OS and WebLogic patch compliance across managed servers.</p></li>
-      </ol>
+      <div class="wins">
+        <div>
+          <p class="wins__n">50+ teams</p>
+          <h3>Digx Deploy</h3>
+          <p>A self-service platform for deploying to Oracle Cloud, with rollback and live health monitoring. I gathered the requirements from the release team, then built it.</p>
+        </div>
+        <div>
+          <p class="wins__n">50+ teams</p>
+          <h3>Release-status hub</h3>
+          <p>One Oracle APEX hub for builds, deployments and job tracking. Jenkins and GitHub events became automatic updates, so onsite and offshore teams no longer waited for someone to write one.</p>
+        </div>
+        <div>
+          <p class="wins__n">100%</p>
+          <h3>Patch compliance</h3>
+          <p>Patch automation, critical-CVE fixes and WebLogic hardening contributed to full OS and WebLogic compliance across managed servers.</p>
+        </div>
+      </div>
+      <ul class="steps">
+        <li><h3>Upgrade readiness</h3><p>An agentic-AI tool that checks readiness before an upgrade, in place of manual patchset checks and trial and error.</p></li>
+        <li><h3>Zero-touch releases</h3><p>GitLab CI pipelines on Docker and Kubernetes that carry core-banking releases end to end, with quality checks built in.</p></li>
+      </ul>
     </section>
 
     <section class="band background" aria-labelledby="bg-title">

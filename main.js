@@ -7,6 +7,16 @@
     paint();
   }
 
+  /* Referral Scout: one job, five screens */
+  document.querySelectorAll('.journey').forEach(journey => {
+    const steps = [...journey.querySelectorAll('[data-step]')];
+    const screens = [...journey.querySelectorAll('.journey__screen img')];
+    steps.forEach((step, n) => step.addEventListener('click', () => {
+      steps.forEach((s, k) => s.setAttribute('aria-pressed', String(k === n)));
+      screens.forEach((s, k) => { s.hidden = k !== n; });
+    }));
+  });
+
   /* Teleprompter: your screen, or what viewers receive */
   const share = document.querySelector('.share');
   if (share) {

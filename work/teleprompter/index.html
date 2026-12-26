@@ -5,7 +5,7 @@
   <meta name="viewport" content="width=device-width, initial-scale=1">
   <title>Teleprompter | Arpit Singh</title>
   <meta name="description" content="How a Windows teleprompter stays out of screen shares, and how that was measured across Zoom, Chrome, Edge and OBS.">
-  <meta name="theme-color" content="#2b2350">
+  <meta name="theme-color" content="#113c42">
   <link rel="canonical" href="https://myportfolio-arpit-9005.vercel.app/work/teleprompter/">
   <meta property="og:type" content="article">
   <meta property="og:url" content="https://myportfolio-arpit-9005.vercel.app/work/teleprompter/">
@@ -86,7 +86,17 @@
         <h2>Following a voice, not a clock</h2>
         <div class="case__body">
           <p>Scrolling at a fixed speed drifts as soon as you pause. Follow my voice matches the words you say to the script, using the English recognizer that ships with Windows. Audio stays on the PC and is never stored.</p>
-          <p>On two talks the matching had not been tuned on, the reading line stayed within 12 words of the voice at least 95% of the time. Scrolling by loudness alone managed 24% to 44%.</p>
+          <p>I tested it on two talks the matching had not been tuned on, against scrolling by loudness alone.</p>
+          <figure class="chart chart--prompter">
+            <figcaption>Share of the time the reading line stayed within 12 words of the voice</figcaption>
+            <dl>
+              <div><dt>Follow my voice</dt><dd>95% or more</dd>
+                <dd class="chart__plot" aria-hidden="true"><svg width="100%" height="20"><line class="axis" x1="0" x2="100%" y1="10" y2="10"/><rect class="to" x="0%" width="95%" y="2" height="16" rx="4"/></svg></dd></div>
+              <div><dt>Loudness alone</dt><dd>24% to 44%, by talk</dd>
+                <dd class="chart__plot" aria-hidden="true"><svg width="100%" height="20"><line class="axis" x1="0" x2="100%" y1="10" y2="10"/><rect class="from" x="24%" width="20%" y="2" height="16" rx="4"/></svg></dd></div>
+            </dl>
+            <p class="chart__scale" aria-hidden="true"><span>0</span><span>25</span><span>50</span><span>75</span><span>100%</span></p>
+          </figure>
           <figure class="shot-wide"><img src="/assets/img/proj/tp-write.webp" width="880" height="330" loading="lazy" decoding="async" alt="The Write view with a section title, speaking points and a highlighted cue"><figcaption>Writing speaking points in the app</figcaption></figure>
         </div>
       </section>
