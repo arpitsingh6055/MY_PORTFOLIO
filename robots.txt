@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://myportfolio-arpit-9005.vercel.app/sitemap.xml
+Sitemap: https://myportfolio-ten-theta-86.vercel.app/sitemap.xml
