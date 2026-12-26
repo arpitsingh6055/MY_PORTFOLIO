@@ -18,6 +18,7 @@
   --scout: #1a55d6;
   --shecare: #7d3022;
   --prompter: #2b2350;
+  --study: #ffec80;
   --gutter: max(5vw, 20px);
   --max: 1240px;
   --side: max(var(--gutter), (100vw - var(--max)) / 2);
@@ -82,18 +83,19 @@ figcaption, .small { font-size: .9375rem; line-height: 1.5; color: var(--ink-2);
 .product--scout { background: var(--scout); }
 .product--shecare { background: var(--shecare); }
 .product--prompter { background: var(--prompter); }
+.product--study { background: var(--study); }
 .product__text { align-self: center; padding: clamp(56px, 7vw, 104px) 0; }
 .product__text > p { max-width: 33rem; margin-top: 20px; }
 .product__lead { font-size: 1.25rem; line-height: 1.45; }
 .product__status { font-weight: 600; }
 .product .actions { margin-top: 30px; }
-.product--shecare .product__text { order: 2; }
+:is(.product--shecare, .product--study) .product__text { order: 2; }
 
 .panels { display: flex; gap: clamp(12px, 1.6vw, 24px); align-items: flex-start; height: clamp(520px, 50vw, 700px); }
 .panels img { flex: 1 1 0; width: 0; border-radius: 14px; }
 .panels--scout img:nth-child(1) { margin-top: 72px; }
 .panels--scout img:nth-child(2) { margin-top: 168px; }
-.panels--shecare { height: auto; align-self: center; padding: 64px 0; }
+:is(.panels--shecare, .panels--study) { height: auto; align-self: center; padding: 64px 0; }
 .panels--shecare img:nth-child(2) { margin-top: 56px; }
 
 /* Teleprompter demonstration: the same slide, seen from two sides */
@@ -224,11 +226,11 @@ figcaption, .small { font-size: .9375rem; line-height: 1.5; color: var(--ink-2);
   .case-hero__text { padding: 56px 0 40px; }
   .case-hero__img { height: 340px; margin-top: 0; }
   .product__text { padding: 60px 0 36px; }
-  .product--shecare .product__text { order: 0; }
+  :is(.product--shecare, .product--study) .product__text { order: 0; }
   .panels { height: clamp(440px, 112vw, 760px); }
   .panels--scout img:nth-child(1) { margin-top: 0; }
   .panels--scout img:nth-child(2) { margin-top: 56px; }
-  .panels--shecare, .share { height: auto; padding: 0 0 60px; }
+  .panels--shecare, .panels--study, .share { height: auto; padding: 0 0 60px; }
   .photos li, .photos .wide { grid-column: span 6; }
   .photos .wide, .photos li:last-child { grid-column: span 12; }
 }
