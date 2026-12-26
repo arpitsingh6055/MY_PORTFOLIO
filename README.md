@@ -1,19 +1,24 @@
 # Arpit Singh · Portfolio
 
-Static site, no build step. Vercel serves it as-is.
-
-## Deploy on Vercel
-1. Commit and push this folder to `github.com/arpitsingh6055/MY_PORTFOLIO`.
-2. On vercel.com: Add New → Project → import `MY_PORTFOLIO`.
-3. Framework preset: **Other**. Leave build command and output directory empty. Deploy.
-4. After the first deploy, replace both `https://YOUR-DOMAIN.vercel.app/` placeholders (canonical link and og:image) in `index.html` with the real URL.
+Static site: HTML, one stylesheet, one script. No build step. Vercel serves the folder as it is.
 
 ## Preview locally
-`python -m http.server 8000` in this folder, then open http://localhost:8000
-(Opening index.html directly as a file breaks the root-relative paths.)
+
+Run `python -m http.server 8000` in this folder and open http://localhost:8000. Opening `index.html` as a file breaks the root-relative paths.
 
 ## Files
-- `index.html` – all content
-- `styles.css` – design tokens at the top; light and dark themes follow the visitor's system setting
-- `main.js` – scroll reveals, count-up numbers, active nav, copy-email. Everything is visible without JS, and motion is off when the visitor has "reduce motion" enabled
-- `assets/img/` – photos (WebP) and project screenshots taken from each project's own site; `assets/og.jpg` social preview; CV PDF
+
+| File | What it holds |
+|---|---|
+| `index.html` | Home page: products, Oracle, background, outdoors, contact |
+| `work/<product>/index.html` | One case page per product |
+| `styles.css` | All styles. Colours and spacing are at the top; each product has its own colour |
+| `main.js` | Teleprompter view switch, photo viewer, copy email, SheCare estimate demo. The pages read in full without it |
+| `assets/` | Photos, screenshots, CV, self-hosted font (Instrument Sans, SIL Open Font License) |
+| `vercel.json` | Caching and security headers. The content security policy allows only this site's own files, so inline styles and scripts are blocked |
+
+The header and footer are repeated in each page, so change them in all four. A new page also needs a line in `sitemap.xml`. If the domain changes, update the canonical and `og:` links, `sitemap.xml` and `robots.txt`.
+
+## Where the facts come from
+
+SheCare and Teleprompter figures come from the READMEs and docs in their repositories, and the Referral Scout research from its product site. The SheCare demo in `main.js` is a port of `app/lib/cycle_engine.dart` for three to six cycles; update it if that method changes.

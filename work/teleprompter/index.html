@@ -1,0 +1,111 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Teleprompter | Arpit Singh</title>
+  <meta name="description" content="How a Windows teleprompter stays out of screen shares, and how that was measured across Zoom, Chrome, Edge and OBS.">
+  <meta name="theme-color" content="#2b2350">
+  <link rel="canonical" href="https://myportfolio-arpit-9005.vercel.app/work/teleprompter/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://myportfolio-arpit-9005.vercel.app/work/teleprompter/">
+  <meta property="og:title" content="Teleprompter | Arpit Singh">
+  <meta property="og:description" content="How a Windows teleprompter stays out of screen shares, and how that was measured across Zoom, Chrome, Edge and OBS.">
+  <meta property="og:image" content="https://myportfolio-arpit-9005.vercel.app/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Arpit Singh. I build tools that make complex workflows easier to run.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/main.js" defer></script>
+</head>
+<body class="is-case">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="head">
+    <a class="head__name" href="/">Arpit Singh</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/#work">Work</a></li>
+        <li><a href="/#experience">Experience</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="case-hero product--prompter on-colour">
+      <div class="case-hero__text">
+        <h1>Teleprompter</h1>
+        <p>A floating script window for Windows. You can read it, while screen shares, recordings and screenshots leave it out.</p>
+        <div class="actions">
+        <a class="btn" href="https://github.com/arpitsingh6055/teleprompter">See the source</a>
+        <a class="link" href="https://github.com/arpitsingh6055/teleprompter/releases">Preview builds</a>
+        </div>
+      </div>
+        <div class="share">
+          <div class="share__switch" role="group" aria-label="Choose a view">
+            <button type="button" data-view="mine" aria-pressed="true">Your screen</button>
+            <button type="button" data-view="viewer" aria-pressed="false">What viewers see</button>
+          </div>
+          <div class="share__screen">
+            <p class="share__title">Delivery time fell by a third</p>
+            <div class="bars" aria-hidden="true"><i></i><i></i><i></i><i></i><i></i><i></i></div>
+            <div class="prompter"><b>What we found</b><span>Most of it came from one warehouse.</span><span>Pause, then show the next chart.</span></div>
+          </div>
+          <p class="small" role="status" data-caption data-mine="Illustration: the script sits over your slide, on your screen only." data-viewer="Illustration: the shared picture has the slide and no script.">Illustration: the script sits over your slide, on your screen only.</p>
+        </div>
+    </section>
+    <dl class="facts">
+    <div><dt>Platform</dt><dd>Windows 10 (2004) and newer</dd></div>
+    <div><dt>Status</dt><dd>Preview, unsigned builds</dd></div>
+    <div><dt>Built with</dt><dd>C++, Win32, Direct2D, DirectComposition</dd></div>
+    <div><dt>Network access</dt><dd>None</dd></div>
+    </dl>
+    <div class="case">
+      <section>
+        <h2>One screen, two audiences</h2>
+        <div class="case__body">
+          <p>Presenting from one display means choosing between your slides and your notes. This window sits over the slides, stays out of the shared picture, and never takes the keyboard: the next arrow key still turns the slide.</p>
+          <figure class="shot-wide"><img src="/assets/img/proj/tp-app.webp" width="880" height="330" loading="lazy" decoding="async" alt="The teleprompter window showing a script over a coloured test pattern, with playback controls above it"><figcaption>The app over a test pattern. This picture comes from a special test build, because the real one can’t be captured.</figcaption></figure>
+        </div>
+      </section>
+      <section>
+        <h2>Proving that something is invisible</h2>
+        <div class="case__body">
+          <p>A blank result can also mean that the test is broken. So the tests build a second version with protection turned off, and first confirm that the captures can see that one. These figures are from an earlier build, on a Windows 11 PC.</p>
+          <dl class="pairs">
+            <div><dt>Screen capture, protection off</dt><dd>1,002,340 of 1,003,200 pixels changed</dd></div>
+            <div><dt>Same capture, eight protected states</dt><dd>0 pixels changed</dd></div>
+            <div><dt>Zoom recording, protected, 617 frames</dt><dd>Only the mouse pointer’s small patch changed</dd></div>
+          </dl>
+          <p>Automated tests repeat this with Chrome, Edge and OBS. The app also looks for itself in a real capture while it runs, and blanks the script if it ever finds itself.</p>
+        </div>
+      </section>
+      <section>
+        <h2>Following a voice, not a clock</h2>
+        <div class="case__body">
+          <p>Scrolling at a fixed speed drifts as soon as you pause. Follow my voice matches the words you say to the script, using the English recognizer that ships with Windows. Audio stays on the PC and is never stored.</p>
+          <p>On two talks the matching had not been tuned on, the reading line stayed within 12 words of the voice at least 95% of the time. Scrolling by loudness alone managed 24% to 44%.</p>
+          <figure class="shot-wide"><img src="/assets/img/proj/tp-write.webp" width="880" height="330" loading="lazy" decoding="async" alt="The Write view with a section title, speaking points and a highlighted cue"><figcaption>Writing speaking points in the app</figcaption></figure>
+        </div>
+      </section>
+      <section>
+        <h2>What it cannot hide from</h2>
+        <div class="case__body">
+          <p>A duplicated display, an HDMI capture card or a camera pointed at the monitor can still see the script. The app keeps the script blank while Windows reports a duplicated display or a remote session, and the limits are written down for users.</p>
+          <p>Next is a signed Microsoft Store package, so that Windows 11 will run it without a warning.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <nav class="next" aria-label="More work">
+    <a href="/#work">All work</a>
+    <a href="/work/referral-scout/">Next: Referral Scout</a>
+  </nav>
+  <footer class="foot">
+    <p>© 2026 Arpit Singh</p>
+    <a href="#main">Back to top</a>
+  </footer>
+</body>
+</html>

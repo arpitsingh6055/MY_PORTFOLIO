@@ -1,0 +1,133 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>SheCare | Arpit Singh</title>
+  <meta name="description" content="How SheCare keeps cycle data on the phone, and why it sometimes refuses to give an estimate. Includes a working demo of the method.">
+  <meta name="theme-color" content="#7d3022">
+  <link rel="canonical" href="https://myportfolio-arpit-9005.vercel.app/work/shecare/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://myportfolio-arpit-9005.vercel.app/work/shecare/">
+  <meta property="og:title" content="SheCare | Arpit Singh">
+  <meta property="og:description" content="How SheCare keeps cycle data on the phone, and why it sometimes refuses to give an estimate. Includes a working demo of the method.">
+  <meta property="og:image" content="https://myportfolio-arpit-9005.vercel.app/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Arpit Singh. I build tools that make complex workflows easier to run.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/main.js" defer></script>
+</head>
+<body class="is-case">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="head">
+    <a class="head__name" href="/">Arpit Singh</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/#work">Work</a></li>
+        <li><a href="/#experience">Experience</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="case-hero product--shecare on-colour">
+      <div class="case-hero__text">
+        <h1>SheCare</h1>
+        <p>A period tracker that keeps your cycle on your phone and nowhere else. No account, no cloud, no ads, no internet permission.</p>
+        <div class="actions">
+        <a class="btn" href="https://arpitsingh6055.github.io/SheCare/">Visit the site</a>
+        <a class="link" href="https://github.com/arpitsingh6055/SheCare/releases/tag/v0.2.0">Download v0.2.0</a>
+        <a class="link" href="https://github.com/arpitsingh6055/SheCare">Source</a>
+        </div>
+      </div>
+      <img class="case-hero__img" src="/assets/img/proj/welcome.webp" width="600" height="997" alt="SheCare welcome screen with three promises: stays on this phone, estimates not certainty, not for contraception">
+    </section>
+    <dl class="facts">
+    <div><dt>Platform</dt><dd>Android 10 and newer</dd></div>
+    <div><dt>Status</dt><dd>Preview, not clinically validated</dd></div>
+    <div><dt>Built with</dt><dd>Flutter, Dart, SQLCipher, Kotlin</dd></div>
+    <div><dt>Tests</dt><dd>110 unit and widget, 2 on-device</dd></div>
+    </dl>
+    <div class="case">
+      <section>
+        <h2>Privacy you can check</h2>
+        <div class="case__body">
+          <p>Cycle data can reveal a pregnancy, a health condition or a medication. SheCare starts from one rule: the data never needs to leave the phone, so the app is built so that it can’t.</p>
+          <dl class="pairs">
+            <div><dt>No internet permission</dt><dd>Not requested in the release build, so Android itself blocks a connection.</dd></div>
+            <div><dt>Encrypted records</dt><dd>An AES-256 SQLCipher database, with its key protected by Android’s Keystore or by an optional PIN.</dd></div>
+            <div><dt>Your own exit</dt><dd>An encrypted backup with a separate recovery key, and a PDF or CSV for a doctor.</dd></div>
+          </dl>
+        </div>
+      </section>
+      <section>
+        <h2>An estimate that knows when to stop</h2>
+        <div class="case__body">
+          <p>Most trackers give a confident date whatever the history looks like. SheCare uses the middle value of recent cycles, shows a range that widens as they vary, and gives no date when they differ by more than 20 days.</p>
+          <p>Try the rule. Change the last four cycles and see what the app would say about the next one.</p>
+          <div class="est">
+            <div class="est__presets" role="group" aria-label="Example histories">
+              <button type="button" data-cycles="29,29,28,30" aria-pressed="true">Steady</button>
+              <button type="button" data-cycles="26,31,35,28" aria-pressed="false">Varied</button>
+              <button type="button" data-cycles="22,43,26,50" aria-pressed="false">Irregular</button>
+            </div>
+            <div class="est__rows">
+              <label for="c1">Cycle 1<input id="c1" type="range" min="15" max="60" value="29"><span class="est__days">29 days</span></label>
+              <label for="c2">Cycle 2<input id="c2" type="range" min="15" max="60" value="29"><span class="est__days">29 days</span></label>
+              <label for="c3">Cycle 3<input id="c3" type="range" min="15" max="60" value="28"><span class="est__days">28 days</span></label>
+              <label for="c4">Cycle 4<input id="c4" type="range" min="15" max="60" value="30"><span class="est__days">30 days</span></label>
+            </div>
+            <div class="est__out" role="status">
+              <strong>Day 27 to day 31</strong>
+              <p>The middle cycle is 29 days. The cycles differ by 2 days, so the range is 2 days either side.</p>
+            </div>
+          </div>
+          <p class="small">This demo follows the app’s published method for three or more cycles and stores nothing. It is not medical advice or contraception.</p>
+        </div>
+      </section>
+      <section>
+        <h2>Checked against real cycles</h2>
+        <div class="case__body">
+          <p>The method in the current code was fitted and tested on 1,649 cycles from 159 women in a Marquette University study, predicting each cycle only from that woman’s earlier ones. About 80% of periods started inside the range shown, and the typical miss was 2.3 days.</p>
+          <p>The app uses the median because people forget to log. When a tenth of the logs were removed at random, the average’s typical error rose from 2.28 to 3.39 days, while the median’s rose only from 2.30 to 2.63.</p>
+        </div>
+      </section>
+      <section>
+        <h2>Redesigned around one question</h2>
+        <div class="case__body">
+          <p>The first version, called Avela, was rough. It asked for a PIN before anything else, and gave no estimate until several periods had been logged. I reviewed it screen by screen and rebuilt it around what someone opens it to ask: when is my next period?</p>
+          <div class="shots" role="group" aria-label="Screenshots" tabindex="0">
+            <figure><img src="/assets/img/proj/today.webp" width="600" height="997" loading="lazy" decoding="async" alt="Today screen with cycle day 16 and the next period in about 14 days"><figcaption>Today: one number, one button</figcaption></figure>
+            <figure><img src="/assets/img/proj/checkin.webp" width="600" height="997" loading="lazy" decoding="async" alt="Daily check-in sheet with chips for bleeding, body and mood"><figcaption>Check-in: tap what applies</figcaption></figure>
+            <figure><img src="/assets/img/proj/start-sheet.webp" width="600" height="997" loading="lazy" decoding="async" alt="Period started sheet explaining that the chosen day will move the start date"><figcaption>It explains a change before saving</figcaption></figure>
+          </div>
+          <dl class="pairs">
+            <div><dt>Download size</dt><dd>72.3 MB, now 11.2 MB on a typical phone</dd></div>
+            <div><dt>Main tabs</dt><dd>Four, now three</dd></div>
+            <div><dt>PIN</dt><dd>Required, now optional</dd></div>
+            <div><dt>Unit and widget tests</dt><dd>23, now 110</dd></div>
+          </dl>
+        </div>
+      </section>
+      <section>
+        <h2>Before it can be a real release</h2>
+        <div class="case__body">
+          <p>A clinician still needs to review the estimate rules and health prompts. It also needs an independent security review, testing on physical phones running Android 13 to 15, and a Google Play release. All testing so far has been on an Android 10 emulator.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <nav class="next" aria-label="More work">
+    <a href="/#work">All work</a>
+    <a href="/work/teleprompter/">Next: Teleprompter</a>
+  </nav>
+  <footer class="foot">
+    <p>© 2026 Arpit Singh</p>
+    <a href="#main">Back to top</a>
+  </footer>
+</body>
+</html>

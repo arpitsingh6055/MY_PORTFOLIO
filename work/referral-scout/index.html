@@ -1,0 +1,120 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1">
+  <title>Referral Scout | Arpit Singh</title>
+  <meta name="description" content="How Referral Scout turned a scattered referral search into one browser side panel, and where it leaves the decision to the user.">
+  <meta name="theme-color" content="#1a55d6">
+  <link rel="canonical" href="https://myportfolio-arpit-9005.vercel.app/work/referral-scout/">
+  <meta property="og:type" content="article">
+  <meta property="og:url" content="https://myportfolio-arpit-9005.vercel.app/work/referral-scout/">
+  <meta property="og:title" content="Referral Scout | Arpit Singh">
+  <meta property="og:description" content="How Referral Scout turned a scattered referral search into one browser side panel, and where it leaves the decision to the user.">
+  <meta property="og:image" content="https://myportfolio-arpit-9005.vercel.app/assets/og.jpg">
+  <meta property="og:image:width" content="1200">
+  <meta property="og:image:height" content="630">
+  <meta property="og:image:alt" content="Arpit Singh. I build tools that make complex workflows easier to run.">
+  <meta name="twitter:card" content="summary_large_image">
+  <link rel="icon" href="/assets/favicon.svg" type="image/svg+xml">
+  <link rel="preload" href="/assets/fonts/instrument-sans.woff2" as="font" type="font/woff2" crossorigin>
+  <link rel="stylesheet" href="/styles.css">
+  <script src="/main.js" defer></script>
+</head>
+<body class="is-case">
+  <a class="skip" href="#main">Skip to content</a>
+  <header class="head">
+    <a class="head__name" href="/">Arpit Singh</a>
+    <nav aria-label="Main">
+      <ul>
+        <li><a href="/#work">Work</a></li>
+        <li><a href="/#experience">Experience</a></li>
+        <li><a href="/#contact">Contact</a></li>
+      </ul>
+    </nav>
+  </header>
+  <main id="main">
+    <section class="case-hero product--scout on-colour">
+      <div class="case-hero__text">
+        <h1>Referral Scout</h1>
+        <p>A browser side panel that keeps each job, the person who can refer you, the conversation and the next step in one place.</p>
+        <div class="actions">
+        <a class="btn" href="https://microsoftedge.microsoft.com/addons/detail/referral-scout-jobs-and-/lhfibhgokebhefdagadklckepkbbljhc">Get it for Edge</a>
+        <a class="link" href="https://referral-scout.vercel.app/">Product site</a>
+        <a class="link" href="https://github.com/arpitsingh6055/Referral-Scout">Source</a>
+        </div>
+      </div>
+      <img class="case-hero__img" src="/assets/img/proj/rs-home.webp" width="600" height="1500" alt="Referral Scout home screen, showing a search for people who could give a referral">
+    </section>
+    <dl class="facts">
+    <div><dt>Platform</dt><dd>Chrome and Edge extension</dd></div>
+    <div><dt>Status</dt><dd>Live on Edge Add-ons</dd></div>
+    <div><dt>Built with</dt><dd>TypeScript, Manifest V3, Vite, IndexedDB</dd></div>
+    <div><dt>Data</dt><dd>Stored in your browser</dd></div>
+    </dl>
+    <div class="case">
+      <section>
+        <h2>The search falls apart between the steps</h2>
+        <div class="case__body">
+          <p>Finding a job, finding someone there who can refer you and writing to them are three separate chores. Eighteen interviews with students and working professionals showed where it breaks: people lose track of who they asked, about what, and when.</p>
+          <div class="tally">
+            <p><b>15 of 18</b> described losing a contact, a reply or an opportunity<span aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i></span></p>
+            <p><b>9 of 18</b> kept no record outside LinkedIn<span aria-hidden="true"><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i class="on"></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i><i></i></span></p>
+          </div>
+          <p>Replies typically took one to three weeks, which is long enough to forget the thread.</p>
+        </div>
+      </section>
+      <section>
+        <h2>A side panel, not another app</h2>
+        <div class="case__body">
+          <p>Two concepts were on the table. The deciding question was which risky assumption was easier to live with.</p>
+          <dl class="pairs">
+            <div><dt>A separate career app with a tracker and calendar</dt><dd>Only works if people keep a second app up to date by hand.</dd></div>
+            <div><dt>A side panel beside LinkedIn (chosen)</dt><dd>Only works if people trust a tool to draft and track their outreach.</dd></div>
+          </dl>
+          <p>That choice made trust the main design constraint. By default every message waits for approval, applications stop before Submit, and a LinkedIn limit or security check pauses the work.</p>
+        </div>
+      </section>
+      <section>
+        <h2>What changed after people tried it</h2>
+        <div class="case__body">
+          <p>Students and a working professional used the first prototype on their own laptops. Their complaints set the next version.</p>
+          <dl class="pairs">
+            <div><dt>Too many setup screens</dt><dd>Setup cut to three required steps</dd></div>
+            <div><dt>Unsure what to do next on a job</dt><dd>Every job has one next step</dd></div>
+            <div><dt>Home was a wall of numbers</dt><dd>Home shows only what needs you</dd></div>
+            <div><dt>Waiting for the search to finish</dt><dd>Search runs in the background</dd></div>
+            <div><dt>Unclear which job a reply was about</dt><dd>A helper in the LinkedIn chat names the job</dd></div>
+            <div><dt>Retyping details into forms</dt><dd>Autofill, with fields highlighted for review</dd></div>
+          </dl>
+        </div>
+      </section>
+      <section>
+        <h2>The product today</h2>
+        <div class="case__body">
+          <div class="shots" role="group" aria-label="Screenshots" tabindex="0">
+            <figure><img src="/assets/img/proj/rs-home.webp" width="600" height="1500" loading="lazy" decoding="async" alt="Home screen with a four-step progress tracker and three companies being searched"><figcaption>Home: where the search stands</figcaption></figure>
+            <figure><img src="/assets/img/proj/rs-jobs.webp" width="600" height="1500" loading="lazy" decoding="async" alt="Jobs screen listing companies with counts for asked, accepted, replied and referred"><figcaption>Jobs: the pipeline by company</figcaption></figure>
+            <figure><img src="/assets/img/proj/rs-tracker.webp" width="600" height="1500" loading="lazy" decoding="async" alt="Dark-mode screen showing a live LinkedIn job search with an activity log"><figcaption>A search running</figcaption></figure>
+          </div>
+          <p>It can fill applications on LinkedIn and 27 applicant-tracking systems from your CV. Writing help comes from your own ChatGPT, Gemini or Claude sign-in.</p>
+        </div>
+      </section>
+      <section>
+        <h2>What is still open</h2>
+        <div class="case__body">
+          <p>Eighteen interviews is a small base, and one professional thought referrals matter less in today’s market. The product depends on LinkedIn, where any automation carries some account risk. A paid model for campuses has been proposed but not tested.</p>
+        </div>
+      </section>
+    </div>
+  </main>
+  <nav class="next" aria-label="More work">
+    <a href="/#work">All work</a>
+    <a href="/work/shecare/">Next: SheCare</a>
+  </nav>
+  <footer class="foot">
+    <p>© 2026 Arpit Singh</p>
+    <a href="#main">Back to top</a>
+  </footer>
+</body>
+</html>
